@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diana. Last Hours in Paris</title>
+<meta name="claude:search" content="Draft presentation site for publishers about a non-fiction investigation into the final weeks and hours of Princess Diana. Dark page with the book cover, fact sheet, reviews, witnesses, contents, rights sold, publication schedule and contacts. Book proposal, press kit for translation rights.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1015;--bg2:#141922;--line:#262d39;--ink:#ece8e1;--mute:#9aa4b1;--cold:#d4b06a;--red:#d4b06a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:20px}
+h3{font-size:26px;margin-bottom:8px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:var(--cold)}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.alt{background:var(--bg2)}
+.lead{font-size:18px;color:var(--ink)}
+.mute{color:var(--mute)}
+.small{font-size:14px;color:var(--mute)}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,16,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:22px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+nav b{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;margin-right:auto}
+nav a,nav b,nav .lang{flex:none}
+.lang{display:flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+nav .lang a{padding:8px 10px;font-size:13px;font-weight:600;color:var(--mute)}
+nav .lang a.on{background:var(--cold);color:var(--bg)}
+.wa{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border-radius:4px;background:#25d366;color:#08130c;font-weight:600;text-decoration:none;font-size:15px}
+.wa:focus-visible,.waf:focus-visible{outline:2px solid var(--cold);outline-offset:3px}
+.waf{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:6;width:56px;height:56px;border-radius:50%;background:#25d366;color:#08130c;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+.waf svg{width:30px;height:30px}
+nav a{color:var(--mute);text-decoration:none;font-size:15px;padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-areas:"t c" "t q";column-gap:clamp(24px,4vw,56px);row-gap:28px;align-items:start;max-width:1240px;margin:0 auto}
+.hero h1{font-size:clamp(44px,6.4vw,84px);margin:0 0 18px}
+.spec{margin:26px 0 0;border:1px solid var(--line);border-radius:8px;background:var(--bg2)}
+.spec div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:11px 18px;border-top:1px solid var(--line)}
+.spec div:first-child{border-top:0}
+.spec dt{color:var(--mute);font-size:14px;padding-top:1px}
+.spec dd{margin:0;font-size:15px}
+.spec .hot{color:var(--cold);font-weight:600}
+@media(max-width:480px){.spec div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.hero h1 span{display:block;font-weight:500;font-size:.62em;color:var(--cold);margin-top:8px}
+.kick{color:var(--mute);font-size:15px}
+.by{font-size:19px;margin-bottom:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;font-size:15px}
+.b1{background:var(--ink);color:var(--bg)}
+.b2{border:1px solid var(--line);color:var(--ink)}
+.btn:focus-visible,nav a:focus-visible,button:focus-visible{outline:2px solid var(--cold);outline-offset:3px}
+.cov{margin:0;justify-self:center;width:min(100%,440px)}.cov img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px #262d39}.cov figcaption{font-size:13px;color:var(--mute);margin-top:12px}
+.hero>div:first-child{grid-area:t;align-self:center}.cov{grid-area:c}
+.qs{grid-area:q;justify-self:center;width:min(100%,440px)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-top:1px solid var(--line)}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline:2px solid var(--cold);outline-offset:4px}
+.track blockquote{flex:0 0 100%;scroll-snap-align:start;padding-top:16px;font-size:20px;line-height:1.3}
+.track blockquote footer{font-size:13px;margin-top:8px}
+.qc{display:flex;align-items:center;gap:8px;margin-top:14px}
+.qc button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+.qc button:hover{border-color:var(--cold);color:var(--cold)}
+.qc button:focus-visible{outline:2px solid var(--cold);outline-offset:2px}
+.dots{display:flex;gap:6px;margin-left:6px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--cold)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"c" "t" "q"}.cov{width:min(100%,300px)}.qs{width:100%}}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:clamp(32px,5vw,56px)}
+.figs div{padding:18px 18px 4px 0;border-right:1px solid var(--line);margin-right:18px}
+.figs div:last-child{border:0}
+.figs strong{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(38px,5vw,58px);line-height:1;font-weight:600}
+.figs span{color:var(--mute);font-size:14px}
+@media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border:0}}
+/* two-col */
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.path{list-style:none;margin:22px 0 26px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--cold)}
+.path li{padding:12px 12px 0 0;position:relative}
+.path li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--cold)}
+.path li:last-child::before{background:var(--red)}
+.path b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;line-height:1.1;margin-top:4px}
+.path span{font-size:14px;color:var(--mute);display:block;line-height:1.4}
+@media(max-width:600px){.path{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+.intro{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.3vw,28px);line-height:1.3;margin:0 0 22px}
+.body{font-size:16px;line-height:1.7;color:#c9ced6;margin-bottom:24px}.body b{color:var(--ink);font-weight:600}
+.tags{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
+.verdict{font-size:17px;line-height:1.6;font-weight:500;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:0 0 20px}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0}
+.meta dt{font-size:14px;color:var(--mute)}.meta dd{margin:2px 0 0;font-size:15px}
+@media(max-width:600px){.meta{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(20px,3vw,32px);align-self:start}
+#author .panel{background:var(--bg)}
+.panel h3{color:var(--cold);font-size:clamp(26px,2.6vw,32px);margin-bottom:6px}
+ul.new{list-style:none;margin:0;padding:0}
+ul.new li{padding:16px 0;border-top:1px solid var(--line)}ul.new li:first-child{border-top:0}
+ul.new li b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+ul.new li span{color:var(--mute);font-size:15px}
+/* witnesses */
+.wit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.wit{grid-template-columns:minmax(0,1fr)}}
+.wit article{border-top:2px solid var(--cold);padding-top:18px}
+.wit article.key{border-color:var(--red)}
+.wit .role{color:var(--cold);font-size:14px;margin-bottom:10px}
+.wit .key .role{color:var(--red)}
+/* quotes */
+.q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+@media(max-width:820px){.q{grid-template-columns:minmax(0,1fr)}}
+blockquote{margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(24px,2.6vw,32px);line-height:1.2}
+blockquote footer{font-family:Inter,sans-serif;font-size:14px;color:var(--mute);margin-top:14px;line-height:1.5}
+/* contents */
+.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:900px){.parts{grid-template-columns:minmax(0,1fr)}}
+.parts h3{font-size:22px;color:var(--cold);margin-bottom:12px}
+.parts ol{list-style:none;margin:0;padding:0}
+.parts li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.parts li i{font-style:normal;color:var(--mute);width:2ch;flex:none;text-align:right}
+.parts li.hl{color:var(--ink)}
+.parts li.hl em{font-style:normal;color:var(--red);font-size:13px;margin-left:auto;flex:none;padding-left:8px}
+/* rights */
+.rights{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 24px}
+.rights div{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.rights div b{font-weight:500}
+.rights div span{color:var(--mute);text-align:right}
+.rights div.open{border-top-color:var(--red)}
+.rights div.open b,.rights div.open span{color:var(--red)}
+/* timeline */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:8px}
+.steps div{background:var(--bg);padding:16px 14px;border-top:3px solid var(--line)}
+.steps div:last-child{border-top-color:var(--red)}
+.steps b{display:block;font-size:15px;margin-bottom:4px}
+.steps span{font-size:14px;color:var(--mute)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:820px){.cmp{grid-template-columns:minmax(0,1fr)}}
+.cmp div{padding:20px;border:1px solid var(--line);border-radius:6px}
+.cmp div.us{border-color:var(--cold);background:rgba(188,212,240,.06)}
+.cmp b{display:block;margin-bottom:6px}
+.cmp span{color:var(--mute);font-size:15px}
+/* contacts */
+.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:700px){.ct{grid-template-columns:minmax(0,1fr)}}
+.ct div{border-top:2px solid var(--ink);padding-top:16px}
+.ct p{margin-bottom:6px}
+button.cp{font:inherit;font-size:14px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:4px;min-height:44px;padding:0 14px;cursor:pointer;margin-top:8px}
+footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+<b>Diana. Last Hours</b><span class="lang"><a href="index.html" lang="ru">РУС</a><a href="kz.html" lang="kk">ҚАЗ</a><a class="on" href="en.html" lang="en">ENG</a></span>
+<a href="#book">The book</a><a href="#witnesses">Witnesses</a><a href="#author">The author</a><a href="#contents">Contents</a><a href="#market">Why now</a><a href="#rights">Rights</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="band">
+<div class="hero">
+<div>
+<h1>Diana<span>Last Hours in Paris</span></h1>
+<div class="by"><span class="mute">Author:</span> <a href="#author">Xavier Rossey</a></div>
+<p class="lead">Thirty years after the tragedy, most anniversary books will retell the story from sources known for decades. Not this one. Three first-hand testimonies, two of them published for the first time, the findings of the official French and British investigations, and years of the author’s own research.</p>
+<dl class="spec">
+<div><dt>Genre</dt><dd>Non-fiction: historical investigation, narrative non-fiction</dd></div>
+<div><dt>Readers</dt><dd>General readers, Diana’s admirers, fans of true crime and historical investigation</dd></div>
+<div><dt>Original</dt><dd>French and English, ≈66,000 words, manuscript complete</dd></div>
+<div><dt>Worldwide release</dt><dd>Summer 2027, for the 30th anniversary of Diana’s death</dd></div>
+<div><dt>Rights</dt><dd class="hot">Russian language, CIS countries: available</dd></div>
+</dl>
+</div>
+
+<figure class="cov"><img src="cover.jpg" width="768" height="1024" alt="Book cover: the golden Flame of Liberty on black marble, titled DIANA. Dernières heures à Paris, Xavier Rossey"><figcaption>The Flame of Liberty by the Pont de l’Alma, a place of remembrance for Diana in Paris.</figcaption></figure>
+<div class="qs"><div class="track" id="qt" tabindex="0" role="region" aria-label="Reviews">
+<blockquote>“This feels unique – a strength it isn’t just about the crash – with lots of new material.”
+<footer>Andrew Lownie, bestselling author, Fellow of the Royal Historical Society, founder of the Andrew Lownie Literary Agency (London)</footer></blockquote>
+<blockquote>“A gripping manuscript: beautifully structured, very well written, a real page-turner.”
+<footer>Carl Lindsten, Nona publishers (Sweden)</footer></blockquote>
+</div>
+<div class="qc"><button type="button" id="qp" aria-label="Previous review">&#8592;</button><button type="button" id="qnx" aria-label="Next review">&#8594;</button><span class="dots" id="qd"></span></div>
+</div>
+</div>
+
+<div class="in">
+<div class="figs">
+<div><strong>3</strong><span>first-hand witnesses, two speaking for the first time</span></div>
+<div><strong>18</strong><span>chapters in three parts, plus a timeline of events</span></div>
+<div><strong>30</strong><span>years since Diana’s death on 31 August 2027</span></div>
+<div><strong>7</strong><span>foreign publishers have already bought rights</span></div>
+</div>
+</div>
+</header>
+
+<section class="band alt" id="book"><div class="in two">
+<div>
+<h2>Neither biography nor conspiracy theory</h2>
+<p class="intro">With precision and restraint, the book reconstructs the chain of events that led to Diana’s death: the summer of 1997, the final hours in Paris, the rescue effort in the tunnel and what happened inside the Pitié-Salpêtrière Hospital.</p>
+<p class="body"><b>What it draws on.</b> The findings of the French and British investigations (Operation Paget, the coroner’s inquest), forensic evidence, press archives from France, the UK, Spain and Italy, documentaries and personal interviews, including Professor Coriat and Claude Garrec, a friend of the driver Henri Paul.</p>
+<p class="verdict">Rather than amplifying conspiracy theories, the book takes them apart one by one and shows why Mohamed Al-Fayed promoted the claim of an assassination.</p>
+</div>
+<div class="panel">
+<h3>New in this book</h3>
+<ul class="new">
+<li><b>How forgeries were manufactured</b><span>Paris Match, Elle and Spain’s Interviú coordinated the publication of fabricated documents after Diana’s death, with the involvement of a well-known French journalist.</span></li>
+<li><b>The fake “pregnancy letter”</b><span>The origin and international spread of the document claiming that Diana was pregnant.</span></li>
+<li><b>The story behind “The Kiss”</b><span>What really lies behind the famous photograph of Diana and Dodi.</span></li>
+<li><b>The engagement and the ring: fact or legend?</b><span>Were Diana and Dodi about to announce an engagement, as Mohamed Al-Fayed claimed? Did he know about Dodi’s plan to evade the paparazzi, and what does that say about his later campaign?</span></li>
+<li><b>The “cursed” Mercedes and Henri Paul’s role</b><span>The car had been damaged in an earlier accident and earmarked for scrapping. The driver’s personality, his evening, the question of alcohol and how far the paparazzi chase really caused the crash.</span></li>
+</ul>
+</div>
+</div></section>
+
+<section class="band" id="witnesses"><div class="in">
+<h2>Three first-hand voices</h2>
+<div class="wit">
+<article class="key">
+<div class="role">Pitié-Salpêtrière Hospital · first time in English</div>
+<h3>Daniel Bourdon</h3>
+<p>An officer of the Paris Anti-Crime Brigade (BAC) on duty that night. He was in charge of security at the hospital, stayed at Diana’s side from her arrival until her death and guarded her body, keeping the press away. The chapter “A Night at the Salpêtrière” is written in the first person.</p>
+</article>
+<article>
+<div class="role">The Jonikal yacht · published for the first time</div>
+<h3>Luigi Del Tevere</h3>
+<p>Captain of Mohamed Al-Fayed’s yacht, on which Diana and Dodi spent their last summer. He saw them away from the cameras, not as the media later portrayed them.</p>
+</article>
+<article>
+<div class="role">The Jonikal yacht · published for the first time</div>
+<h3>Cristiano Iacopini</h3>
+<p>The chef on board. A rare view of the couple’s daily life at sea, behind the scenes and at the table, in the last weeks before Paris.</p>
+</article>
+</div>
+</div></section>
+
+<section class="band alt" id="author"><div class="in two">
+<div>
+<h2>The author</h2>
+<p class="lead">Xavier Rossey is a Belgian author of long-form non-fiction investigations based on primary sources, official documents and direct testimony.</p>
+<p><a href="https://www.xavierrossey.com">xavierrossey.com</a></p>
+</div>
+<div class="panel">
+<h3>Previous books</h3>
+<ul class="new">
+<li><b>“Tous manipulés” (2010)</b><span>On the Marc Dutroux case, one of the most traumatic crimes in Belgium’s recent history. Later translated into Italian, it became a reference for specialists of the case.</span></li>
+<li><b>“La Reine de l’arnaque” (2023)</b><span>On an international fraud network built around the Frenchwoman Catherine Techer.</span></li>
+</ul>
+</div>
+</div></section>
+
+<section class="band" id="contents"><div class="in">
+<h2>Contents</h2>
+<p class="mute">Foreword · Prologue: “Paris, Saturday 30 August 1997. Four people are waiting at the staff entrance of the Ritz…”</p>
+<div class="parts" id="parts"></div>
+<p class="small" style="margin-top:20px">From the French manuscript (September 2026). Chapter titles are working translations.</p>
+</div></section>
+
+<section class="band alt" id="market"><div class="in">
+<h2>Why now</h2>
+<div class="two">
+<div>
+<p class="lead">31 August 2027 marks 30 years since Diana’s death. Interest in her story is rising again: anniversary publications, broadcasts, viewers of The Crown and Spencer, readers of Prince Harry’s Spare.</p>
+<p>The book will be published in several countries at the same time, in summer 2027. A premium documentary based on it is being developed with <a href="https://www.rocheproductions.com">Roche Productions</a> for the French channel M6, with prospects of broadcast in other countries: one more news hook for a Russian-language edition.</p>
+</div>
+<div class="cmp">
+<div><b>Biographies</b><span>Morton, Tina Brown, Bradford, the memoirs of Harry and Charles Spencer: about her life, not her last hours.</span></div>
+<div><b>Conspiracy books</b><span>“Diana: Case Solved”, “How They Murdered Princess Diana”: murder theories without factual grounding.</span></div>
+<div class="us"><b>This book</b><span>Facts, documents, insider witnesses and the myths taken apart. There is no comparable title.</span></div>
+</div>
+</div>
+<h3 style="margin-top:44px">To publish by 31 August 2027</h3>
+<div class="steps">
+<div><b>January–February</b><span>Rights agreement through the author’s agent</span></div>
+<div><b>March–May</b><span>Translation from French (can be done by the representative)</span></div>
+<div><b>June</b><span>Editing, proofreading, cover</span></div>
+<div><b>July</b><span>Printing, announcements, pre-orders</span></div>
+<div><b>August 2027</b><span>Release for the 30th anniversary, alongside the international editions</span></div>
+</div>
+</div></section>
+
+<section class="band" id="rights"><div class="in">
+<h2>Translation rights already sold</h2>
+<div class="rights" id="rl"></div>
+<p class="small" style="margin-top:16px">Original languages: French and English. All foreign editions come out in 2027; the author announces new territories as agreements are signed (<a href="https://www.xavierrossey.com/news">news on the author’s website</a>). Russian-language rights for the CIS countries, including Kazakhstan and Russia, are open to offers.</p>
+</div></section>
+
+<section class="band alt" id="contact"><div class="in">
+<h2>Contact</h2>
+<div class="ct">
+<div>
+<p class="small">Project representative for the CIS (including Kazakhstan and Russia)</p>
+<p style="font-size:20px">Dinara Orazbayeva</p>
+<p class="mute">Questions about the book and negotiations with publishers in Russian.</p><p>Translation of the book from French into Russian.</p>
+<p>WhatsApp: +7 701 524 63 61</p>
+<a class="wa" href="https://wa.me/77015246361"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.5L3 29l6.9-1.8c1.9 1 4 1.6 6.1 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.2 9.9 10 5.2 16 5.2s10.8 4.7 10.8 10.6S22 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2.7 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Message on WhatsApp</a>
+</div>
+<div>
+<p class="small">International rights and contracts</p>
+<p style="font-size:20px">Karin Michelberger</p>
+<p class="mute">Publishing Rights Agent &amp; Scout, Germany</p>
+<p>representation@xavierrossey.com</p>
+<button class="cp" id="cpk" type="button">Copy e-mail</button>
+</div>
+</div>
+</div></section>
+
+<a class="waf" href="https://wa.me/77015246361" aria-label="Message on WhatsApp: +7 701 524 63 61"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.5L3 29l6.9-1.8c1.9 1 4 1.6 6.1 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.2 9.9 10 5.2 16 5.2s10.8 4.7 10.8 10.6S22 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2.7 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<footer class="f">“Diana. Last Hours in Paris” · Xavier Rossey · out in summer 2027 · materials for publishers, draft version<br>Author’s website: <a href="https://www.xavierrossey.com">www.xavierrossey.com</a></footer>
+
+<script>
+{
+const parts=[
+ ['Part one',[[1,'Summer 1997'],[2,'Diana and Dodi'],[3,'Arrival in Paris'],[4,'The fatal plan'],[5,'Twenty-three minutes past midnight']]],
+ ['Part two',[[6,'The paparazzi'],[7,'A cursed car'],[8,'The Fiat Uno'],[9,'Henri Paul'],[10,'“Tell me yes”'],[11,'Pregnant?'],[12,'Diana isolated'],[13,'The forgery industry: the Paris Match method'],[14,'Mohamed Al-Fayed’s crusade']]],
+ ['Part three',[[15,'The first on the scene'],[16,'The emergency response'],[17,'A night at the Salpêtrière'],[18,'Place Diana'],['','Timeline']]]
+];
+document.getElementById('parts').innerHTML=parts.map(([t,ch])=>'<div><h3>'+t+'</h3><ol>'+ch.map(([n,c])=>'<li><i>'+n+'</i>'+c+'</li>').join('')+'</ol></div>').join('');
+const rights=[['USA and UK','Weldon Owen'],['Italy','Piemme (Mondadori)'],['Romania','Corint'],['Czech Republic','Dobrovský'],['Estonia','Sinisukk'],['Finland','Tammi (Bonnier Books)'],['Sweden','Nona (Tukan)'],['CIS, incl. Kazakhstan and Russia','available']];
+document.getElementById('rl').innerHTML=rights.map(([c,p],i)=>'<div'+(i===rights.length-1?' class="open"':'')+'><b>'+c+'</b><span>'+p+'</span></div>').join('');
+const b=document.getElementById('cpk');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('representation@xavierrossey.com');b.textContent='Copied'}catch(e){b.textContent='Select the address above'}});
+const qt=document.getElementById('qt'),qd=document.getElementById('qd'),qn=qt.children.length;
+qd.innerHTML='<i></i>'.repeat(qn);
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const qcur=()=>Math.round(qt.scrollLeft/qt.clientWidth);
+const qgo=i=>{i=(i+qn)%qn;qt.scrollTo({left:i*qt.clientWidth,behavior:rm?'auto':'smooth'})};
+const qmark=()=>{const c=qcur();[...qd.children].forEach((e,i)=>e.classList.toggle('on',i===c))};
+let qtimer=rm?null:setInterval(()=>{if(!qt.matches(':hover'))qgo(qcur()+1)},7000);
+const qstop=()=>{clearInterval(qtimer);qtimer=null};
+qt.addEventListener('scroll',qmark,{passive:true});qmark();
+document.getElementById('qp').addEventListener('click',()=>{qstop();qgo(qcur()-1)});
+document.getElementById('qnx').addEventListener('click',()=>{qstop();qgo(qcur()+1)});
+qt.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){qstop();qgo(qcur()+1)}else if(e.key==='ArrowLeft'){qstop();qgo(qcur()-1)}});
+qt.addEventListener('pointerdown',qstop);}
+</script>
+</body>
+</html>
