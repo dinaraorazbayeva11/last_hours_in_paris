@@ -274,7 +274,7 @@ footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(-
 <h3 style="margin-top:44px">To publish by 31 August 2027</h3>
 <div class="steps">
 <div><b>January–February</b><span>Rights agreement through the author’s agent</span></div>
-<div><b>March–May</b><span>Translation from French (can be done by the representative)</span></div>
+<div><b>March–May</b><span>Translation from French</span></div>
 <div><b>June</b><span>Editing, proofreading, cover</span></div>
 <div><b>July</b><span>Printing, announcements, pre-orders</span></div>
 <div><b>August 2027</b><span>Release for the 30th anniversary, alongside the international editions</span></div>
@@ -284,14 +284,14 @@ footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(-
 <section class="band" id="rights"><div class="in">
 <h2>Translation rights already sold</h2>
 <div class="rights" id="rl"></div>
-<p class="small" style="margin-top:16px">Original languages: French and English. All foreign editions come out in 2027; the author announces new territories as agreements are signed (<a href="https://www.xavierrossey.com/news">news on the author’s website</a>). Russian-language rights for the CIS countries, including Kazakhstan and Russia, are open to offers.</p>
+<p class="small" style="margin-top:16px">Original languages: French and English. All foreign editions come out in 2027; the author announces new territories as agreements are signed (<a href="https://www.xavierrossey.com/news">news on the author’s website</a>). Russian-language rights for the CIS countries are open to offers.</p>
 </div></section>
 
 <section class="band alt" id="contact"><div class="in">
 <h2>Contact</h2>
 <div class="ct">
 <div>
-<p class="small">Project representative for the CIS (including Kazakhstan and Russia)</p>
+<p class="small">Project representative for the CIS</p>
 <p style="font-size:20px">Dinara Orazbayeva</p>
 <p class="mute">Questions about the book and negotiations with publishers in Russian.</p><p>Translation of the book from French into Russian.</p>
 <p>WhatsApp: +7 701 524 63 61</p>
@@ -318,7 +318,7 @@ const parts=[
  ['Part three',[[15,'The first on the scene'],[16,'The emergency response'],[17,'A night at the Salpêtrière'],[18,'Place Diana'],['','Timeline']]]
 ];
 document.getElementById('parts').innerHTML=parts.map(([t,ch])=>'<div><h3>'+t+'</h3><ol>'+ch.map(([n,c])=>'<li><i>'+n+'</i>'+c+'</li>').join('')+'</ol></div>').join('');
-const rights=[['USA and UK','Weldon Owen'],['Italy','Piemme (Mondadori)'],['Romania','Corint'],['Czech Republic','Dobrovský'],['Estonia','Sinisukk'],['Finland','Tammi (Bonnier Books)'],['Sweden','Nona (Tukan)'],['CIS, incl. Kazakhstan and Russia','available']];
+const rights=[['USA and UK','Weldon Owen'],['Italy','Piemme (Mondadori)'],['Romania','Corint'],['Czech Republic','Dobrovský'],['Estonia','Sinisukk'],['Finland','Tammi (Bonnier Books)'],['Sweden','Nona (Tukan)'],['CIS countries','available']];
 document.getElementById('rl').innerHTML=rights.map(([c,p],i)=>'<div'+(i===rights.length-1?' class="open"':'')+'><b>'+c+'</b><span>'+p+'</span></div>').join('');
 const b=document.getElementById('cpk');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('representation@xavierrossey.com');b.textContent='Copied'}catch(e){b.textContent='Select the address above'}});

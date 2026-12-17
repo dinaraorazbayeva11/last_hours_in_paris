@@ -274,7 +274,7 @@ footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(-
 <h3 style="margin-top:44px">2027 жылғы 31 тамызға үлгеру үшін</h3>
 <div class="steps">
 <div><b>Қаңтар–ақпан</b><span>Автордың агенті арқылы құқықтарға шарт</span></div>
-<div><b>Наурыз–мамыр</b><span>Француз тілінен аударма (өкілдің күшімен жасалуы мүмкін)</span></div>
+<div><b>Наурыз–мамыр</b><span>Француз тілінен аударма</span></div>
 <div><b>Маусым</b><span>Редакциялау, корректура, мұқаба</span></div>
 <div><b>Шілде</b><span>Басып шығару, анонстар, алдын ала тапсырыс</span></div>
 <div><b>2027 жылғы тамыз</b><span>30 жылдыққа шығару, халықаралық басылымдармен бір мезгілде</span></div>
@@ -284,14 +284,14 @@ footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(-
 <section class="band" id="rights"><div class="in">
 <h2>Аударма құқықтары сатылған елдер</h2>
 <div class="rights" id="rl"></div>
-<p class="small" style="margin-top:16px">Түпнұсқа тілдері: француз және ағылшын. Барлық шетелдік басылымдар 2027 жылы шығады; жаңа аумақтар туралы автор шарттар жасалған сайын хабарлайды (<a href="https://www.xavierrossey.com/news">автордың сайтындағы жаңалықтар</a>). Қазақстан мен Ресейді қоса алғанда ТМД елдері үшін орыс тіліндегі құқықтар ұсыныстарға ашық.</p>
+<p class="small" style="margin-top:16px">Түпнұсқа тілдері: француз және ағылшын. Барлық шетелдік басылымдар 2027 жылы шығады; жаңа аумақтар туралы автор шарттар жасалған сайын хабарлайды (<a href="https://www.xavierrossey.com/news">автордың сайтындағы жаңалықтар</a>). ТМД елдері үшін орыс тіліндегі құқықтар ұсыныстарға ашық.</p>
 </div></section>
 
 <section class="band alt" id="contact"><div class="in">
 <h2>Байланыс</h2>
 <div class="ct">
 <div>
-<p class="small">ТМД аумағындағы жоба өкілі (Қазақстан мен Ресейді қоса алғанда)</p>
+<p class="small">ТМД аумағындағы жоба өкілі</p>
 <p style="font-size:20px">Динара Оразбаева</p>
 <p class="mute">Кітап туралы сұрақтар және баспалармен орыс тілінде келіссөздер.</p><p>Кітапты француз тілінен орыс тіліне аудару қызметі.</p>
 <p>WhatsApp: +7 701 524 63 61</p>
@@ -318,7 +318,7 @@ const parts=[
  ['Үшінші бөлім',[[15,'Оқиға орнына алғаш келгендер'],[16,'Құтқарушылар'],[17,'Сальпетриердегі түн'],[18,'Диана алаңы'],['','Хронология']]]
 ];
 document.getElementById('parts').innerHTML=parts.map(([t,ch])=>'<div><h3>'+t+'</h3><ol>'+ch.map(([n,c])=>'<li><i>'+n+'</i>'+c+'</li>').join('')+'</ol></div>').join('');
-const rights=[['АҚШ және Ұлыбритания','Weldon Owen'],['Италия','Piemme (Mondadori)'],['Румыния','Corint'],['Чехия','Dobrovský'],['Эстония','Sinisukk'],['Финляндия','Tammi (Bonnier Books)'],['Швеция','Nona (Tukan)'],['ТМД, Қазақстан мен Ресейді қоса алғанда','ашық']];
+const rights=[['АҚШ және Ұлыбритания','Weldon Owen'],['Италия','Piemme (Mondadori)'],['Румыния','Corint'],['Чехия','Dobrovský'],['Эстония','Sinisukk'],['Финляндия','Tammi (Bonnier Books)'],['Швеция','Nona (Tukan)'],['ТМД елдері','ашық']];
 document.getElementById('rl').innerHTML=rights.map(([c,p],i)=>'<div'+(i===rights.length-1?' class="open"':'')+'><b>'+c+'</b><span>'+p+'</span></div>').join('');
 const b=document.getElementById('cpk');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('representation@xavierrossey.com');b.textContent='Көшірілді'}catch(e){b.textContent='Жоғарыдағы мекенжайды белгілеңіз'}});

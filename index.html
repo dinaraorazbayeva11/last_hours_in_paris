@@ -276,7 +276,7 @@ footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(-
 <h3 style="margin-top:44px">Чтобы успеть к 31 августа 2027</h3>
 <div class="steps">
 <div><b>Январь–февраль</b><span>Договор на права через агента автора</span></div>
-<div><b>Март–май</b><span>Перевод с французского (возможен силами представителя)</span></div>
+<div><b>Март–май</b><span>Перевод с французского</span></div>
 <div><b>Июнь</b><span>Редактура, корректура, обложка</span></div>
 <div><b>Июль</b><span>Печать, анонсы, предзаказ</span></div>
 <div><b>Август 2027</b><span>Выход к 30-летию, одновременно с мировыми изданиями</span></div>
@@ -286,7 +286,7 @@ footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(-
 <section class="band" id="rights"><div class="in">
 <h2>Права на перевод уже проданы</h2>
 <div class="rights" id="rl"></div>
-<p class="small" style="margin-top:16px">Языки оригинала: французский и английский. Все иностранные издания выходят в 2027 году; о новых территориях автор объявляет по мере заключения договоров (<a href="https://www.xavierrossey.com/news">новости на сайте автора</a>). Права на русский язык для стран СНГ, включая Казахстан и Россию, открыты для предложений.</p>
+<p class="small" style="margin-top:16px">Языки оригинала: французский и английский. Все иностранные издания выходят в 2027 году; о новых территориях автор объявляет по мере заключения договоров (<a href="https://www.xavierrossey.com/news">новости на сайте автора</a>). Права на русский язык для стран СНГ открыты для предложений.</p>
 </div></section>
 
 
@@ -295,7 +295,7 @@ footer.f{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(-
 <h2>Контакт</h2>
 <div class="ct">
 <div>
-<p class="small">Представитель проекта на территории СНГ (включая Казахстан и Россию)</p>
+<p class="small">Представитель проекта на территории СНГ</p>
 <p style="font-size:20px">Динара Оразбаева</p>
 <p class="mute">Вопросы по книге и переговоры с издательствами на русском языке.</p><p>Услуги перевода книги с французского на русский.</p>
 <p>WhatsApp: +7 701 524 63 61</p>
@@ -323,7 +323,7 @@ const parts=[
  ['Часть третья',[[15,'Первые на месте'],[16,'Спасатели'],[17,'Ночь в Сальпетриер'],[18,'Площадь Дианы'],['','Хронология']]]
 ];
 document.getElementById('parts').innerHTML=parts.map(([t,ch])=>'<div><h3>'+t+'</h3><ol>'+ch.map(([n,c,m])=>'<li'+(m?' class="hl"':'')+'><i>'+n+'</i>'+c+(m?'<em>'+m+'</em>':'')+'</li>').join('')+'</ol></div>').join('');
-const rights=[['США и Великобритания','Weldon Owen'],['Италия','Piemme (Mondadori)'],['Румыния','Corint'],['Чехия','Dobrovský'],['Эстония','Sinisukk'],['Финляндия','Tammi (Bonnier Books)'],['Швеция','Nona (Tukan)'],['СНГ, включая Казахстан и Россию','открыто']];
+const rights=[['США и Великобритания','Weldon Owen'],['Италия','Piemme (Mondadori)'],['Румыния','Corint'],['Чехия','Dobrovský'],['Эстония','Sinisukk'],['Финляндия','Tammi (Bonnier Books)'],['Швеция','Nona (Tukan)'],['Страны СНГ','открыто']];
 document.getElementById('rl').innerHTML=rights.map(([c,p],i)=>'<div'+(i===rights.length-1?' class="open"':'')+'><b>'+c+'</b><span>'+p+'</span></div>').join('');
 const b=document.getElementById('cpk');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('representation@xavierrossey.com');b.textContent='Скопировано'}catch(e){b.textContent='Выделите адрес выше'}});
